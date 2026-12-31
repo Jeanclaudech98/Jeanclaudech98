@@ -14,7 +14,7 @@ I build AI agents, automations and web apps with Claude Code, Hermes and n8n, an
 
 ## What I build
 
-| | |
+| Project | What it does |
 | --- | --- |
 | **[AI systems](https://www.jeanclaudech.com/project/systems)** | Automations for video, lead generation and content, built with n8n |
 | **[Hermes agent team](https://www.jeanclaudech.com/project/hermes)** | One agent builds, another tests, and I approve |
